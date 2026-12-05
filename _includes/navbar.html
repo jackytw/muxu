@@ -18,7 +18,11 @@
             <div class="hidden md:block">
                 <div class="ml-10 flex items-center space-x-6">
                     <a href="/"
-                        class="hover:text-muxu-accent transition-colors px-3 py-2 rounded-md text-sm font-medium {% if page.url == '/' %}text-muxu-accent font-bold{% else %}text-gray-300{% endif %}">
+                        class="hover:text-muxu-accent transition-colors px-3 py-2 rounded-md text-sm font-medium {% if page.url == '/' or page.url == '/ai-network-admin/' %}text-muxu-accent font-bold{% else %}text-gray-300{% endif %}">
+                        <i class="fa-solid fa-server mr-1.5 text-xs text-muxu-accent"></i>AI 網管大師
+                    </a>
+                    <a href="/easydispatch/"
+                        class="hover:text-muxu-accent transition-colors px-3 py-2 rounded-md text-sm font-medium {% if page.url == '/easydispatch/' %}text-muxu-accent font-bold{% else %}text-gray-300{% endif %}">
                         <i class="fa-solid fa-clipboard-check mr-1.5 text-xs text-muxu-accent"></i>易派遣系統
                     </a>
                     <a href="/about/"
@@ -50,7 +54,10 @@
     <!-- Mobile Menu Panel -->
     <div id="mobile-menu" class="hidden md:hidden bg-muxu-secondary border-b border-gray-700">
         <div class="px-3 pt-2 pb-4 space-y-2">
-            <a href="/" class="block hover:bg-gray-700 px-3 py-2 rounded-md text-base font-medium {% if page.url == '/' %}text-muxu-accent font-bold{% else %}text-gray-300{% endif %}">
+            <a href="/" class="block hover:bg-gray-700 px-3 py-2 rounded-md text-base font-medium {% if page.url == '/' or page.url == '/ai-network-admin/' %}text-muxu-accent font-bold{% else %}text-gray-300{% endif %}">
+                <i class="fa-solid fa-server mr-2 text-muxu-accent"></i>AI 網管大師
+            </a>
+            <a href="/easydispatch/" class="block hover:bg-gray-700 px-3 py-2 rounded-md text-base font-medium {% if page.url == '/easydispatch/' %}text-muxu-accent font-bold{% else %}text-gray-300{% endif %}">
                 <i class="fa-solid fa-clipboard-check mr-2 text-muxu-accent"></i>易派遣系統
             </a>
             <a href="/about/" class="block hover:bg-gray-700 px-3 py-2 rounded-md text-base font-medium {% if page.url == '/about/' %}text-muxu-accent font-bold{% else %}text-gray-300{% endif %}">

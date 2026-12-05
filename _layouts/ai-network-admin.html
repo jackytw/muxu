@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="zh-TW" class="scroll-smooth">
+
+<head>
+    {% include head.html %}
+    <!-- AI 網管大師產品結構化資料 -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "AI 網管大師 (AI Server Management Master)",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Linux, Windows, Docker",
+        "offers": {
+            "@type": "Offer",
+            "price": "Contact for quotation",
+            "priceCurrency": "TWD"
+        },
+        "description": "自架型 AI 驅動智慧伺服器與網路維運平台，以自主管理事件串接伺服器監控、網路設備探測、日誌分析、RAG 知識庫、弱點掃描、軟體更新與多渠道通知。",
+        "author": {
+            "@type": "Organization",
+            "name": "沐旭科技有限公司",
+            "url": "{{ site.url }}"
+        }
+    }
+    </script>
+</head>
+
+<body class="font-sans antialiased selection:bg-muxu-accent selection:text-muxu-dark bg-[#0b1120] text-gray-100 min-h-screen">
+
+    {% include navbar.html %}
+
+    <!-- Hero Section -->
+    <header class="relative pt-36 pb-20 md:pt-44 md:pb-28 hero-pattern overflow-hidden border-b border-gray-800 bg-[#0b1120]">
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[650px] h-[360px] bg-sky-500/15 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-4xl mx-auto">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-400 text-sm font-semibold mb-6 shadow-sm">
+                    <span class="w-2 h-2 rounded-full bg-sky-400 animate-pulse"></span>
+                    <span>地端自架 ‧ 自主事件閉環 ‧ RAG 知識實證 ‧ 主動安全防護</span>
+                </div>
+
+                <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-black mb-4 tracking-tight text-white leading-tight">
+                    AI 網管大師
+                </h1>
+                <p class="text-lg sm:text-xl font-mono text-transparent bg-clip-text bg-gradient-to-r from-sky-400 via-cyan-300 to-blue-500 font-bold mb-6">
+                    AI Server Management Master
+                </p>
+
+                <p class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-100 mb-6">
+                    以 AI 串接監控、診斷、知識庫與安全處置
+                </p>
+
+                <p class="text-base sm:text-lg md:text-xl text-gray-400 mb-10 max-w-3xl mx-auto leading-relaxed">
+                    自架型智慧伺服器與網路維運管理平台。當受監控服務停止或設備異常時自動建立「自主管理事件」，由 AI 彙整日誌線索、提出處置建議並結合 RAG 維運手冊查證，持續取樣驗證恢復至結案，打造可追溯、高可靠的 IT 維運閉環。
+                </p>
+
+                <!-- CTA Buttons -->
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
+                    <a href="#contact"
+                        class="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-sky-400 to-blue-500 text-slate-950 rounded-xl font-bold text-lg hover:from-sky-300 hover:to-blue-400 transition-all shadow-lg shadow-sky-500/25 flex items-center justify-center gap-2 group">
+                        <i class="fa-solid fa-calendar-check text-xl group-hover:scale-110 transition-transform"></i>
+                        <span>預約展示與導入評估</span>
+                    </a>
+                    <a href="#features"
+                        class="w-full sm:w-auto px-8 py-4 bg-slate-900 hover:bg-slate-800 text-gray-200 border border-slate-700 hover:border-sky-400/50 rounded-xl font-semibold text-lg transition-all flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-cubes text-sky-400"></i>
+                        <span>探索核心模組</span>
+                    </a>
+                </div>
+
+                <!-- Trust Indicators -->
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-left max-w-4xl mx-auto pt-6 border-t border-slate-800/80">
+                    <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-900/60 border border-slate-800">
+                        <i class="fa-solid fa-rotate text-sky-400 text-xl"></i>
+                        <div class="text-xs sm:text-sm">
+                            <div class="text-white font-bold">自主事件閉環</div>
+                            <div class="text-gray-400">異常追蹤與恢復驗證</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-900/60 border border-slate-800">
+                        <i class="fa-solid fa-book-open-reader text-blue-400 text-xl"></i>
+                        <div class="text-xs sm:text-sm">
+                            <div class="text-white font-bold">RAG 知識實證</div>
+                            <div class="text-gray-400">引用精準定位原文件</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-900/60 border border-slate-800">
+                        <i class="fa-solid fa-shield-halved text-emerald-400 text-xl"></i>
+                        <div class="text-xs sm:text-sm">
+                            <div class="text-white font-bold">威脅自動阻絕</div>
+                            <div class="text-gray-400">主機防火牆與弱點掃描</div>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-3 p-3 rounded-lg bg-slate-900/60 border border-slate-800">
+                        <i class="fa-solid fa-server text-cyan-400 text-xl"></i>
+                        <div class="text-xs sm:text-sm">
+                            <div class="text-white font-bold">完全地端自架</div>
+                            <div class="text-gray-400">Docker + 本地 Gemma 4</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 自主管理流程圖展示 -->
+            <div class="mt-16 max-w-5xl mx-auto">
+                <div class="gradient-border shadow-2xl">
+                    <div class="gradient-border-content p-2 sm:p-4 overflow-hidden">
+                        <div class="bg-slate-950 rounded-lg overflow-hidden border border-slate-800">
+                            <div class="bg-slate-900 px-4 py-3 flex items-center justify-between border-b border-slate-800">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-3 h-3 rounded-full bg-rose-500 inline-block"></span>
+                                    <span class="w-3 h-3 rounded-full bg-amber-500 inline-block"></span>
+                                    <span class="w-3 h-3 rounded-full bg-emerald-500 inline-block"></span>
+                                    <span class="text-xs text-gray-400 ml-2 font-mono">AI 網管大師 ‧ 自主管理工作流程</span>
+                                </div>
+                                <div class="text-xs text-sky-400 font-mono hidden sm:block">
+                                    <i class="fa-solid fa-lock mr-1"></i> 資料落地 ‧ 唯讀診斷與受控核准
+                                </div>
+                            </div>
+                            <div class="p-4 bg-slate-950">
+                                <img src="/images/ai-network-admin/workflow-comic.png"
+                                    alt="AI 網管大師自主管理流程：01 發現異常、02 診斷與查證、03 通知與處置、04 驗證恢復"
+                                    loading="lazy" decoding="async"
+                                    class="rounded-lg w-full h-auto object-contain border border-slate-800 shadow-lg">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 自主管理閉環流程 Section -->
+    <section id="workflow" class="section-padding bg-muxu-primary">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-sky-400 font-bold tracking-wide uppercase text-sm mb-2 block">Autonomous Operations</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">AI 如何協同各項維運功能？</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">以「自主管理事件」為核心狀態機，避免重複告警轟炸，將監控證據、AI 判讀、知識查證與結案依據集中於同一條時間軸。</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-muxu-secondary p-8 rounded-2xl border border-gray-800 hover:border-sky-400 transition-all hover:-translate-y-1">
+                    <div class="text-sky-400 font-black text-3xl mb-4 font-mono">01</div>
+                    <h3 class="text-xl font-bold text-white mb-3">發現異常並集中追蹤</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        確認指定服務（systemd／WinRM）停止或網路設備離線時自動建立事件。異常持續期間沿用同一事件集中保留樣本與證據，過渡狀態或瞬斷不誤開事件。
+                    </p>
+                </div>
+
+                <div class="bg-muxu-secondary p-8 rounded-2xl border border-gray-800 hover:border-blue-400 transition-all hover:-translate-y-1">
+                    <div class="text-blue-400 font-black text-3xl mb-4 font-mono">02</div>
+                    <h3 class="text-xl font-bold text-white mb-3">判讀風險並查證建議</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        AI 自動彙整告警與日誌產生異常摘要、風險等級與處置建議（絕不自動執行命令）。值班人員可於 AI 對話檢索 RAG 維運手冊，直接回查引用文件頁碼或行號。
+                    </p>
+                </div>
+
+                <div class="bg-muxu-secondary p-8 rounded-2xl border border-gray-800 hover:border-cyan-400 transition-all hover:-translate-y-1">
+                    <div class="text-cyan-400 font-black text-3xl mb-4 font-mono">03</div>
+                    <h3 class="text-xl font-bold text-white mb-3">依規則通知與執行任務</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        高風險與嚴重風險診斷可依規則自動觸發 Email、Slack、Webhook 或 Telegram 通知；並支援 Cron、事件或 AI 決策觸發任務，以及白名單受控核准修復。
+                    </p>
+                </div>
+
+                <div class="bg-muxu-secondary p-8 rounded-2xl border border-gray-800 hover:border-emerald-400 transition-all hover:-translate-y-1">
+                    <div class="text-emerald-400 font-black text-3xl mb-4 font-mono">04</div>
+                    <h3 class="text-xl font-bold text-white mb-3">重新取樣並驗證恢復</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        系統依後續監控樣本持續更新事件狀態。異常持續時可升級通知，服務連續通過健康驗證後自動結案，並完整保留判斷與處置紀錄供交班與稽核。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心功能模組 Section -->
+    <section id="features" class="section-padding bg-muxu-secondary border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-sky-400 font-bold tracking-wide uppercase text-sm mb-2 block">Core Capabilities</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">六大整合維運核心模組</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">涵蓋基礎設施監控、AI 診斷對話、RAG 知識檢索、資安防禦、更新修補與即時通訊整合。</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- 模組 1 -->
+                <div class="bg-muxu-primary p-8 rounded-2xl border border-gray-800 hover:border-sky-500/50 transition">
+                    <div class="w-12 h-12 bg-sky-500/15 rounded-xl flex items-center justify-center text-sky-400 text-2xl mb-5">
+                        <i class="fa-solid fa-network-wired"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">伺服器與網路設備監控</h3>
+                    <ul class="text-gray-400 text-sm space-y-2 leading-relaxed">
+                        <li><i class="fa-solid fa-check text-sky-400 mr-2"></i>納管 Linux（SSH）與 Windows（WinRM／OpenSSH）主機，即時掌握 CPU 與記憶體狀態</li>
+                        <li><i class="fa-solid fa-check text-sky-400 mr-2"></i>自動探索系統關鍵服務狀態，依自訂週期持續監測</li>
+                        <li><i class="fa-solid fa-check text-sky-400 mr-2"></i>支援 IPv4／IPv6 網路設備探測，離線即時告警並於恢復後自動結案</li>
+                    </ul>
+                </div>
+
+                <!-- 模組 2 -->
+                <div class="bg-muxu-primary p-8 rounded-2xl border border-gray-800 hover:border-blue-500/50 transition">
+                    <div class="w-12 h-12 bg-blue-500/15 rounded-xl flex items-center justify-center text-blue-400 text-2xl mb-5">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">AI 診斷引擎與對話助理</h3>
+                    <ul class="text-gray-400 text-sm space-y-2 leading-relaxed">
+                        <li><i class="fa-solid fa-check text-blue-400 mr-2"></i>支援手動、排程與事件觸發異常診斷，並自動歸併同主機異常事件</li>
+                        <li><i class="fa-solid fa-check text-blue-400 mr-2"></i>即時串流 AI 對話支援結構化報告與圖表呈現，切換會話自動還原目標主機與知識庫</li>
+                        <li><i class="fa-solid fa-check text-blue-400 mr-2"></i>支援針對單一異常事件進行深度追問，並具備多模型容災備援機制</li>
+                    </ul>
+                </div>
+
+                <!-- 模組 3 -->
+                <div class="bg-muxu-primary p-8 rounded-2xl border border-gray-800 hover:border-cyan-500/50 transition">
+                    <div class="w-12 h-12 bg-cyan-500/15 rounded-xl flex items-center justify-center text-cyan-400 text-2xl mb-5">
+                        <i class="fa-solid fa-database"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">企業級 RAG 維運知識庫</h3>
+                    <ul class="text-gray-400 text-sm space-y-2 leading-relaxed">
+                        <li><i class="fa-solid fa-check text-cyan-400 mr-2"></i>支援單檔、資料夾與 S3 串流匯入 TXT、Markdown、CSV、DOCX、XLSX、PPTX、PDF、PNG／JPEG（含 OCR）</li>
+                        <li><i class="fa-solid fa-check text-cyan-400 mr-2"></i>AI 對話可自動選庫或指定最多 3 庫混合檢索，引用精準定位至頁碼／行號／工作表</li>
+                        <li><i class="fa-solid fa-check text-cyan-400 mr-2"></i>每庫獨立選擇 PostgreSQL、本地磁碟、SMB／NFS 或 S3 相容儲存，搜尋與下載權限分離</li>
+                    </ul>
+                </div>
+
+                <!-- 模組 4 -->
+                <div class="bg-muxu-primary p-8 rounded-2xl border border-gray-800 hover:border-emerald-500/50 transition">
+                    <div class="w-12 h-12 bg-emerald-500/15 rounded-xl flex items-center justify-center text-emerald-400 text-2xl mb-5">
+                        <i class="fa-solid fa-shield-virus"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">威脅自動阻絕與弱點掃描</h3>
+                    <ul class="text-gray-400 text-sm space-y-2 leading-relaxed">
+                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>自動分析登入與安全紀錄，透過 Linux UFW／firewalld／iptables 與 Windows 防火牆阻絕可疑外部 IP（含 CIDR 白名單與手動解除）</li>
+                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>整合 NVD CVE 資料庫與 Nuclei、OWASP ZAP、OpenVAS 定期掃描，支援網站目錄探索與代登入檢測</li>
+                        <li><i class="fa-solid fa-check text-emerald-400 mr-2"></i>產出含受影響元件、CVE 與修復建議的報告，支援匯出 Markdown 與 PDF</li>
+                    </ul>
+                </div>
+
+                <!-- 模組 5 -->
+                <div class="bg-muxu-primary p-8 rounded-2xl border border-gray-800 hover:border-amber-500/50 transition">
+                    <div class="w-12 h-12 bg-amber-500/15 rounded-xl flex items-center justify-center text-amber-400 text-2xl mb-5">
+                        <i class="fa-solid fa-arrows-rotate"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">自主軟體更新與日誌聚合</h3>
+                    <ul class="text-gray-400 text-sm space-y-2 leading-relaxed">
+                        <li><i class="fa-solid fa-check text-amber-400 mr-2"></i>支援 Linux（apt／dnf）與 Windows WinRM 全機或單機更新盤點與安裝佇列</li>
+                        <li><i class="fa-solid fa-check text-amber-400 mr-2"></i>Linux 可指定套件版本與維護窗口，追蹤安裝狀態、失敗原因並安排回滾</li>
+                        <li><i class="fa-solid fa-check text-amber-400 mr-2"></i>集中式日誌聚合查詢、異常模式分析與一鍵匯出 CSV，支援管理員保留清理策略</li>
+                    </ul>
+                </div>
+
+                <!-- 模組 6 -->
+                <div class="bg-muxu-primary p-8 rounded-2xl border border-gray-800 hover:border-indigo-500/50 transition">
+                    <div class="w-12 h-12 bg-indigo-500/15 rounded-xl flex items-center justify-center text-indigo-400 text-2xl mb-5">
+                        <i class="fa-brands fa-telegram"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">告警整合與 Telegram 訊息中心</h3>
+                    <ul class="text-gray-400 text-sm space-y-2 leading-relaxed">
+                        <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>集中整合「活躍告警」、「告警規則」與「通知紀錄」，支援確認、靜音與恢復結案</li>
+                        <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>支援 Email、Webhook、Slack 與 Telegram 多渠道即時通知</li>
+                        <li><i class="fa-solid fa-check text-indigo-400 mr-2"></i>支援個人與群組 Telegram 安全綁定、管理員多選預覽推播與投遞狀態追蹤</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 部署架構與安全治理 Section -->
+    <section id="architecture" class="section-padding bg-muxu-primary border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-sky-400 font-bold tracking-wide uppercase text-sm mb-2 block">Deployment & Governance</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">彈性地端部署與企業級安全治理</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">兼顧資料主權、合規稽核與部署便利性，讓企業在可控的資安邊界內導入 AI 智慧維運。</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-muxu-secondary p-8 rounded-2xl border border-gray-800">
+                    <div class="w-12 h-12 bg-sky-500/15 rounded-xl flex items-center justify-center text-sky-400 text-xl mb-5">
+                        <i class="fa-solid fa-cubes"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">容器化自架部署</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        透過 Docker Compose 即可快速完成單機自架建置，所有監控資料、憑證與知識庫文件完全留存於企業自有環境。
+                    </p>
+                </div>
+
+                <div class="bg-muxu-secondary p-8 rounded-2xl border border-gray-800">
+                    <div class="w-12 h-12 bg-emerald-500/15 rounded-xl flex items-center justify-center text-emerald-400 text-xl mb-5">
+                        <i class="fa-solid fa-microchip"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">本地 AI 與 GPU 加速</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        預設支援地端離線 AI 模型推論與向量檢索，並可依規模選配 NVIDIA GPU 加速，亦保留接軌外部相容模型的彈性。
+                    </p>
+                </div>
+
+                <div class="bg-muxu-secondary p-8 rounded-2xl border border-gray-800">
+                    <div class="w-12 h-12 bg-cyan-500/15 rounded-xl flex items-center justify-center text-cyan-400 text-xl mb-5">
+                        <i class="fa-solid fa-user-shield"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">四級分權與完整稽核</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        內建管理員、操作員、稽核員與檢視者角色權限，知識庫搜尋與原檔下載獨立控管，關鍵操作與訊息投遞全程留痕。
+                    </p>
+                </div>
+
+                <div class="bg-muxu-secondary p-8 rounded-2xl border border-gray-800">
+                    <div class="w-12 h-12 bg-amber-500/15 rounded-xl flex items-center justify-center text-amber-400 text-xl mb-5">
+                        <i class="fa-solid fa-plug"></i>
+                    </div>
+                    <h3 class="text-lg font-bold text-white mb-3">多樣化儲存與擴充</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        依資安與容量需求彈性接入本地磁碟、SMB／NFS 或 S3 相容儲存，並可搭配主流弱點掃描器與現有通知系統。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 常見問題 FAQ Section -->
+    <section id="faq" class="section-padding bg-muxu-secondary border-t border-gray-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <span class="text-sky-400 font-bold tracking-wide uppercase text-sm mb-2 block">FAQ</span>
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">常見問題解答</h2>
+                <p class="text-gray-400">關於 AI 網管大師的納管範圍、資安邊界與部署方式說明。</p>
+            </div>
+
+            <div class="space-y-4">
+                <details class="group bg-muxu-primary p-6 rounded-2xl border border-gray-800 open:border-sky-500/50 transition-all">
+                    <summary class="flex justify-between items-center cursor-pointer list-none font-bold text-lg text-white">
+                        <span>1. 支援納管哪些作業系統與網路設備？</span>
+                        <span class="text-sky-400 transition group-open:rotate-180"><i class="fa-solid fa-chevron-down"></i></span>
+                    </summary>
+                    <p class="mt-4 text-gray-300 text-sm leading-relaxed border-t border-gray-800/80 pt-4">
+                        伺服器支援 Linux（透過 SSH 連線與 systemd 服務探索）與 Windows（透過 WinRM 加密會話或 OpenSSH）；網路設備支援 IPv4 與 IPv6 單播位址的 ICMP 探測，並支援 HTTP、HTTPS、TCP 與 TLS 端點健康檢查。
+                    </p>
+                </details>
+
+                <details class="group bg-muxu-primary p-6 rounded-2xl border border-gray-800 open:border-sky-500/50 transition-all">
+                    <summary class="flex justify-between items-center cursor-pointer list-none font-bold text-lg text-white">
+                        <span>2. AI 模型必須連接外部雲端 API 嗎？敏感日誌會不會外洩？</span>
+                        <span class="text-sky-400 transition group-open:rotate-180"><i class="fa-solid fa-chevron-down"></i></span>
+                    </summary>
+                    <p class="mt-4 text-gray-300 text-sm leading-relaxed border-t border-gray-800/80 pt-4">
+                        不需要連網！系統預設採用 Docker Compose 自架並透過本地 <code class="text-sky-300">llama.cpp</code> 執行 Gemma 4 模型與選配 <code class="text-sky-300">embeddinggemma-2</code>，所有伺服器日誌、憑證與知識庫文件皆留存於企業自有環境；同時也保留接軌相容 OpenAI API 外部模型的彈性。
+                    </p>
+                </details>
+
+                <details class="group bg-muxu-primary p-6 rounded-2xl border border-gray-800 open:border-sky-500/50 transition-all">
+                    <summary class="flex justify-between items-center cursor-pointer list-none font-bold text-lg text-white">
+                        <span>3. AI 診斷會不會未經確認就自動重啟服務或修改主機設定？</span>
+                        <span class="text-sky-400 transition group-open:rotate-180"><i class="fa-solid fa-chevron-down"></i></span>
+                    </summary>
+                    <p class="mt-4 text-gray-300 text-sm leading-relaxed border-t border-gray-800/80 pt-4">
+                        不會。AI 異常診斷固定以唯讀模式執行，絕不自動執行建議命令。若企業需啟用受控修復，必須透過環境變數顯式設定白名單服務，且每項修復動作均綁定事件與參數雜湊，經人工核准並於執行前二次驗簽才會執行。
+                    </p>
+                </details>
+
+                <details class="group bg-muxu-primary p-6 rounded-2xl border border-gray-800 open:border-sky-500/50 transition-all">
+                    <summary class="flex justify-between items-center cursor-pointer list-none font-bold text-lg text-white">
+                        <span>4. RAG 知識庫支援哪些檔案格式與儲存空間？</span>
+                        <span class="text-sky-400 transition group-open:rotate-180"><i class="fa-solid fa-chevron-down"></i></span>
+                    </summary>
+                    <p class="mt-4 text-gray-300 text-sm leading-relaxed border-t border-gray-800/80 pt-4">
+                        匯入支援單檔、資料夾與 S3 路徑，格式涵蓋 TXT、Markdown、CSV、DOCX、XLSX、PPTX、PDF、PNG 與 JPEG，並內建無文字頁自動 OCR。每個知識庫可獨立設定儲存於 PostgreSQL、本地磁碟、SMB／NFS 網路分享或 S3 相容儲存。
+                    </p>
+                </details>
+
+                <details class="group bg-muxu-primary p-6 rounded-2xl border border-gray-800 open:border-sky-500/50 transition-all">
+                    <summary class="flex justify-between items-center cursor-pointer list-none font-bold text-lg text-white">
+                        <span>5. 如何管理不同維運人員的權限與稽核紀錄？</span>
+                        <span class="text-sky-400 transition group-open:rotate-180"><i class="fa-solid fa-chevron-down"></i></span>
+                    </summary>
+                    <p class="mt-4 text-gray-300 text-sm leading-relaxed border-t border-gray-800/80 pt-4">
+                        平台內建管理員（Admin）、操作員（Operator）、稽核員（Auditor）與檢視者（Viewer）四級角色權限。知識庫可獨立控制搜尋與原檔下載權限，所有遠端操作、檔案匯入、防火牆阻絕與 Telegram 訊息投遞皆留存完整稽核紀錄。
+                    </p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQPage Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "支援納管哪些作業系統與網路設備？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "伺服器支援 Linux（SSH 與 systemd 服務探索）與 Windows（WinRM 加密會話或 OpenSSH）；網路設備支援 IPv4 與 IPv6 單播位址的 ICMP 探測，並支援 HTTP、HTTPS、TCP 與 TLS 端點檢查。"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "AI 模型必須連接外部雲端 API 嗎？敏感日誌會不會外洩？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "不需要連網。系統預設採用 Docker Compose 自架並透過本地 llama.cpp 執行 Gemma 4 模型與選配 embeddinggemma-2，所有資料皆留存於企業自有環境。"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "AI 診斷會不會未經確認就自動重啟服務或修改主機設定？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "不會。AI 異常診斷固定以唯讀模式執行，絕不自動執行建議命令；受控修復必須透過白名單顯式啟用並經人工核准與二次驗簽。"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "RAG 知識庫支援哪些檔案格式與儲存空間？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "支援 TXT、Markdown、CSV、DOCX、XLSX、PPTX、PDF、PNG 與 JPEG（含 OCR），每個知識庫可獨立選擇 PostgreSQL、本地磁碟、SMB/NFS 或 S3 相容儲存。"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "如何管理不同維運人員的權限與稽核紀錄？",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "內建管理員、操作員、稽核員與檢視者四級 RBAC 角色，知識庫可獨立授權搜尋與下載，並完整留存操作、匯入、封鎖與訊息投遞稽核紀錄。"
+                }
+            }
+        ]
+    }
+    </script>
+
+    {% include contact_footer.html %}
+
+</body>
+
+</html>
